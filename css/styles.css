@@ -776,6 +776,7 @@ ol {
 .mobile-menu.is-open .mobile-menu-links a:nth-child(3) { transition-delay: 0.14s; }
 .mobile-menu.is-open .mobile-menu-links a:nth-child(4) { transition-delay: 0.2s; }
 .mobile-menu.is-open .mobile-menu-links a:nth-child(5) { transition-delay: 0.26s; }
+.mobile-menu.is-open .mobile-menu-links a:nth-child(6) { transition-delay: 0.32s; }
 
 .mobile-menu-links a:hover {
   color: var(--cobalt-bright);

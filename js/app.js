@@ -343,9 +343,13 @@ function initHeaderAndNav() {
     });
   }
 
-  // Active nav highlight on scroll
+  // Active nav highlight on scroll (only inspect in-page hash links)
   const sections = Array.from(navLinks)
-    .map((l) => document.querySelector(l.getAttribute('href')))
+    .map((l) => {
+      const href = l.getAttribute('href') || '';
+      if (!href.startsWith('#') || href.length <= 1) return null;
+      return document.querySelector(href);
+    })
     .filter(Boolean);
 
   if (sections.length) {
