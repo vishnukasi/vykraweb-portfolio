@@ -151,12 +151,12 @@ const PROJECTS = [
 ];
 
 const SERVICE_META = [
-  { label: 'Capability 01', title: 'Business & Corporate' },
-  { label: 'Capability 02', title: 'Fashion & Boutiques' },
-  { label: 'Capability 03', title: 'Restaurants & Dining' },
-  { label: 'Capability 04', title: 'Salons, Spas & Wellness' },
-  { label: 'Capability 05', title: 'Interiors & Architecture' },
-  { label: 'Capability 06', title: 'Redesigns & Motion' }
+  { label: 'Service 01', title: 'Website Development', href: 'services/website-development/' },
+  { label: 'Service 02', title: 'Web Applications', href: 'services/web-applications/' },
+  { label: 'Service 03', title: 'CRM & Business Solutions', href: 'services/crm-business-solutions/' },
+  { label: 'Service 04', title: 'SEO & Digital Growth', href: 'services/seo-digital-growth/' },
+  { label: 'Service 05', title: 'Domain & Hosting', href: 'services/domain-hosting/' },
+  { label: 'Service 06', title: 'Redesign & Maintenance', href: 'services/website-redesign-maintenance/' }
 ];
 
 const WHATSAPP_NUMBER = '917904753462';
@@ -644,6 +644,7 @@ function initServicesShowcase() {
   const imgs = Array.from(document.querySelectorAll('#servicePreviewFrame .service-preview-img'));
   const label = document.getElementById('servicePreviewLabel');
   const title = document.getElementById('servicePreviewTitle');
+  const link = document.getElementById('servicePreviewLink');
 
   if (!rows.length) return;
 
@@ -658,6 +659,7 @@ function initServicesShowcase() {
     if (SERVICE_META[idx]) {
       if (label) label.textContent = SERVICE_META[idx].label;
       if (title) title.textContent = SERVICE_META[idx].title;
+      if (link && SERVICE_META[idx].href) link.setAttribute('href', SERVICE_META[idx].href);
     }
   };
 

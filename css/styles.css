@@ -3070,3 +3070,42 @@ ol {
     transform: none !important;
   }
 }
+
+/* Service link & preview framing modifiers */
+.service-page-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 1.15rem;
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #8ea0ff;
+  transition: gap 0.25s ease, color 0.25s ease;
+}
+
+.service-page-link:hover {
+  gap: 0.72rem;
+  color: #ffffff;
+}
+
+.service-page-link svg {
+  width: 15px;
+  height: 15px;
+}
+
+.service-preview-img.is-top {
+  object-position: top center;
+}
+
+.service-preview-img.is-contain-white {
+  object-fit: contain;
+  background: #ffffff;
+  padding: 1.5rem 1.5rem 5.5rem;
+}
+
+.service-preview-img.is-contain-paper {
+  object-fit: contain;
+  background: #f8f6f2;
+  padding: 1rem 1rem 5.5rem;
+}
