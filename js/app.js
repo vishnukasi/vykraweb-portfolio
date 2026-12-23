@@ -37,7 +37,7 @@ const PROJECTS = [
       'Direct appointment request flow tuned for mobile visitors',
       'Atmospheric imagery framed with refined contrast'
     ],
-    live: 'https://inquisitive-florentine-452604.netlify.app/',
+    live: 'https://serenity-spa-saloon.netlify.app/',
     github: 'https://github.com/vishnukasi'
   },
   {
@@ -101,7 +101,7 @@ const PROJECTS = [
     title: 'Sensoria Spa & Salon',
     desc: 'An intimate, warm-lit web presence crafted for a women-only luxury spa and beauty sanctuary in Arumbakkam, Chennai — guiding visitors calmly from discovery to booking.',
     cover: 'assets/images/projects/sensoria-cover.jpg',
-    full: '',
+    full: 'assets/images/projects/sensoria-full.jpg',
     tech: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design', 'Booking UX'],
     highlights: [
       'Candlelit luxury ambiance establishing immediate visual warmth',
@@ -109,7 +109,7 @@ const PROJECTS = [
       'Prominent yet refined appointment booking actions',
       'Smooth responsive experience tuned for smartphone guests'
     ],
-    live: 'https://cerulean-paprenjak-44f2a8.netlify.app/',
+    live: 'https://sensoria-spa-saloon.netlify.app/',
     github: 'https://github.com/vishnukasi'
   },
   {
@@ -146,6 +146,63 @@ const PROJECTS = [
       'Clean modular CSS design token architecture'
     ],
     live: 'https://www.vykraweb.in/',
+    github: 'https://github.com/vishnukasi'
+  },
+  {
+    id: 'flexfit',
+    category: 'fitness',
+    categoryLabel: 'Fitness & Gym · Choolaimedu, Chennai',
+    title: 'FlexFit Unisex Gym',
+    desc: 'A high-energy, dark-mode gym website crafted for Choolaimedu’s 4.8★ rated unisex fitness studio. Built with electric volt accents, training programs, a live-style Google Popular Times crowd guide, facility gallery, member reviews, and WhatsApp trial bookings.',
+    cover: 'assets/images/projects/flexfit-cover.jpg',
+    full: 'assets/images/projects/flexfit-full.jpg',
+    tech: ['HTML5', 'Modular CSS', 'JavaScript ES6+', 'ExerciseGym Schema', 'Netlify'],
+    highlights: [
+      'Bold dark obsidian & electric volt aesthetic with masked headline reveal and infinite marquee',
+      'Interactive Google Popular Times crowd bar chart helping members pick less-busy hours',
+      'Structured training programs, flexible membership plan cards, and clickable facility gallery',
+      'Direct WhatsApp free-trial inquiry form, Google Maps directions, and interactive map toggle',
+      'Local SEO architecture featuring ExerciseGym JSON-LD schema and Open Graph metadata'
+    ],
+    live: 'https://flextfit-unisex-gym.netlify.app',
+    github: 'https://github.com/vishnukasi'
+  },
+  {
+    id: 'vigrama',
+    category: 'hospitality',
+    categoryLabel: 'Restaurant & Hospitality · Arumbakkam, Chennai',
+    title: 'Vigrama Restaurant (விக்ரமா ஹோட்டல்)',
+    desc: 'A warm, heritage-inspired South Indian dining website built for MMDA Colony’s beloved Arumbakkam restaurant. Features bilingual Tamil-English branding, signature dishes, a searchable full kitchen menu with Veg/Non-Veg filters and order list builder, plus a 200-guest banquet hall showcase.',
+    cover: 'assets/images/projects/vigrama-cover.jpg',
+    full: 'assets/images/projects/vigrama-full.jpg',
+    tech: ['HTML5', 'CSS3', 'JavaScript ES6+', 'Menu Filters', 'Netlify'],
+    highlights: [
+      'Editorial warm-alabaster & terracotta palette with Fraunces and Noto Serif Tamil typography',
+      'Live open-status bar, Google & Swiggy rating strip, and quick-call takeaway actions',
+      'Searchable categorized digital menu with Veg/Non-Veg toggles and interactive Order List builder',
+      'Dedicated story, 200-guest banquet hall celebration section, diner reviews, and Arumbakkam location details',
+      'Mobile-first performance engineered for fast browsing and repeat local customers'
+    ],
+    live: 'https://vigrama.netlify.app',
+    github: 'https://github.com/vishnukasi'
+  },
+  {
+    id: 'aleyamma',
+    category: 'hospitality',
+    categoryLabel: 'Cloud Kitchen & Kerala Dining · Choolaimedu, Chennai',
+    title: "Aleyamma's Kitchen",
+    desc: 'An inviting home-kitchen website crafted for Choolaimedu’s traditional Kerala cloud kitchen. Pairs banana-leaf editorial food photography with house signature cards, an orderable WhatsApp menu bag, Veg filter, search, Swiggy/Zomato links, and 2,500+ community ratings.',
+    cover: 'assets/images/projects/aleyamma-cover.jpg',
+    full: 'assets/images/projects/aleyamma-full.jpg',
+    tech: ['HTML5', 'CSS3', 'JavaScript ES6+', 'WhatsApp Ordering', 'Netlify'],
+    highlights: [
+      'Authentic Kerala home-kitchen aesthetic using deep forest green, cream parchment, and Fraunces serif type',
+      'House signature cards (Pothichoru, Beef Ularthiyathu, Ayala Mulakittathu, Kappa) with quick add-to-order actions',
+      'Interactive searchable menu with category tabs, Veg filter, and WhatsApp order bag checkout',
+      'Trusted social proof across Google, Swiggy, Zomato, and Justdial alongside kitchen timings and FSSAI badge',
+      'Crisp mobile-first ordering flow built to convert local Choolaimedu & Kodambakkam diners'
+    ],
+    live: 'https://aleyammas-kitchen.netlify.app/',
     github: 'https://github.com/vishnukasi'
   }
 ];

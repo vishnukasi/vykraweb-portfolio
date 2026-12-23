@@ -237,12 +237,12 @@
 
               <div class="stage-card stage-tertiary" data-open-project="3" data-cursor="View">
                 <img
-                  src="assets/images/projects/foodies-cover.jpg"
-                  alt="Foodie's restaurant website preview"
+                  src="assets/images/projects/vigrama-cover.jpg"
+                  alt="Vigrama restaurant website preview"
                   loading="eager"
                 />
                 <div class="stage-caption">
-                  <strong>Foodie's</strong>
+                  <strong>Vigrama</strong>
                   <span>Hospitality</span>
                 </div>
               </div>
@@ -312,22 +312,19 @@
           <div class="filter-rail" id="filterRail" role="tablist" aria-label="Filter projects by industry" data-reveal>
             <span class="filter-indicator" id="filterIndicator" aria-hidden="true"></span>
             <button class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">
-              All Works <span class="tab-num">08</span>
+              All Works <span class="tab-num">06</span>
             </button>
             <button class="filter-tab" role="tab" aria-selected="false" data-filter="fashion">
-              Fashion <span class="tab-num">02</span>
+              Fashion <span class="tab-num">01</span>
             </button>
             <button class="filter-tab" role="tab" aria-selected="false" data-filter="wellness">
-              Beauty &amp; Spa <span class="tab-num">03</span>
+              Beauty &amp; Spa <span class="tab-num">02</span>
             </button>
             <button class="filter-tab" role="tab" aria-selected="false" data-filter="hospitality">
-              Hospitality <span class="tab-num">01</span>
+              Hospitality <span class="tab-num">02</span>
             </button>
-            <button class="filter-tab" role="tab" aria-selected="false" data-filter="interiors">
-              Interiors <span class="tab-num">01</span>
-            </button>
-            <button class="filter-tab" role="tab" aria-selected="false" data-filter="brand">
-              Brand &amp; Studio <span class="tab-num">01</span>
+            <button class="filter-tab" role="tab" aria-selected="false" data-filter="fitness">
+              Fitness <span class="tab-num">01</span>
             </button>
           </div>
 
@@ -375,7 +372,7 @@
                 </div>
                 <div class="featured-actions">
                   <a
-                    href="https://hilarious-lamington-d35e36.netlify.app/"
+                    href="https://my-love-fashion.netlify.app/"
                     target="_blank"
                     rel="noopener"
                     class="btn btn-cobalt btn-sm"
@@ -393,21 +390,23 @@
               </div>
             </article>
 
-            <!-- 1: Serenity Luxury Salon & Spa (Wide) -->
+            <!-- 1: Serenity Luxury Salon & Spa (Hover Scroller) -->
             <article
-              class="work-card is-wide"
+              class="work-card"
               data-category="wellness"
               data-open-project="1"
               data-cursor="View"
               data-reveal
             >
-              <div class="work-media">
+              <div class="work-media has-pan">
                 <img
-                  src="assets/images/projects/serenity-cover.jpg"
-                  alt="Serenity Luxury Salon and Spa website preview"
+                  class="pan-img"
+                  src="assets/images/projects/serenity-full.jpg"
+                  alt="Serenity Luxury Salon and Spa full-page website preview"
                   loading="lazy"
                 />
                 <span class="work-badge">Beauty &amp; Wellness</span>
+                <span class="work-pan-hint">Hovering Scroll Preview</span>
                 <span class="work-arrow" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                     <path d="M7 17L17 7M17 7H8M17 7v9" />
@@ -429,26 +428,43 @@
                   <span class="chip">Responsive</span>
                   <span class="chip">Booking Flow</span>
                 </div>
+                <div class="featured-actions">
+                  <a
+                    href="https://serenity-spa-saloon.netlify.app/"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-cobalt btn-sm"
+                    data-stop-modal
+                  >
+                    <span>Visit Live Site</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <path d="M7 17L17 7M17 7H8M17 7v9" />
+                    </svg>
+                  </a>
+                  <button type="button" class="btn btn-outline-dark btn-sm" data-open-project="1">
+                    <span>Case Breakdown</span>
+                  </button>
+                </div>
               </div>
             </article>
 
-            <!-- 2: Mansion Decorators / Chennai Interiors (Narrow) -->
+            <!-- 5: Sensoria Spa & Salon (with Hover Scroller) -->
             <article
-              class="work-card is-narrow"
-              data-category="interiors"
-              data-open-project="2"
+              class="work-card"
+              data-category="wellness"
+              data-open-project="5"
               data-cursor="View"
-              data-reveal="scale"
+              data-reveal
             >
               <div class="work-media has-pan">
                 <img
                   class="pan-img"
-                  src="assets/images/projects/interiors-full.jpg"
-                  alt="Mansion Decorators Chennai Interiors website preview"
+                  src="assets/images/projects/sensoria-full.jpg"
+                  alt="Sensoria Spa and Salon full-page website preview"
                   loading="lazy"
                 />
-                <span class="work-badge">Interiors</span>
-                <span class="work-pan-hint">Scroll Preview</span>
+                <span class="work-badge">Beauty &amp; Wellness</span>
+                <span class="work-pan-hint">Hovering Scroll Preview</span>
                 <span class="work-arrow" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                     <path d="M7 17L17 7M17 7H8M17 7v9" />
@@ -458,44 +474,6 @@
               <div class="work-meta">
                 <div class="work-meta-top">
                   <span>Case Study 03</span>
-                  <span>Chennai</span>
-                </div>
-                <h3>Mansion Decorators Interiors</h3>
-                <p>
-                  Refined architectural showcase for modular kitchens, bespoke woodwork, and
-                  residential interiors across Chennai.
-                </p>
-                <div class="chip-row">
-                  <span class="chip">Architecture</span>
-                  <span class="chip">Consultation UX</span>
-                </div>
-              </div>
-            </article>
-
-            <!-- 5: Sensoria Spa & Salon -->
-            <article
-              class="work-card"
-              data-category="wellness"
-              data-open-project="5"
-              data-cursor="View"
-              data-reveal
-            >
-              <div class="work-media">
-                <img
-                  src="assets/images/projects/sensoria-cover.jpg"
-                  alt="Sensoria Spa and Salon candlelit luxury aesthetic"
-                  loading="lazy"
-                />
-                <span class="work-badge">Beauty &amp; Wellness</span>
-                <span class="work-arrow" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-                    <path d="M7 17L17 7M17 7H8M17 7v9" />
-                  </svg>
-                </span>
-              </div>
-              <div class="work-meta">
-                <div class="work-meta-top">
-                  <span>Case Study 06</span>
                   <span>Arumbakkam, Chennai</span>
                 </div>
                 <h3>Sensoria Spa &amp; Salon</h3>
@@ -508,26 +486,43 @@
                   <span class="chip">Mobile-First</span>
                   <span class="chip">Booking</span>
                 </div>
+                <div class="featured-actions">
+                  <a
+                    href="https://sensoria-spa-saloon.netlify.app/"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-cobalt btn-sm"
+                    data-stop-modal
+                  >
+                    <span>Visit Live Site</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <path d="M7 17L17 7M17 7H8M17 7v9" />
+                    </svg>
+                  </a>
+                  <button type="button" class="btn btn-outline-dark btn-sm" data-open-project="5">
+                    <span>Case Breakdown</span>
+                  </button>
+                </div>
               </div>
             </article>
 
-            <!-- 6: Glow Spa -->
+            <!-- 9: Vigrama Restaurant (Half-width with Full-Page Hover Scroller) -->
             <article
               class="work-card"
-              data-category="wellness"
-              data-open-project="6"
+              data-category="hospitality"
+              data-open-project="9"
               data-cursor="View"
-              data-reveal="scale"
+              data-reveal
             >
               <div class="work-media has-pan">
                 <img
                   class="pan-img"
-                  src="assets/images/projects/glowspa-full.jpg"
-                  alt="Glow Spa luxury salon and spa full-page website preview"
+                  src="assets/images/projects/vigrama-full.jpg"
+                  alt="Vigrama Restaurant Arumbakkam full-page website preview"
                   loading="lazy"
                 />
-                <span class="work-badge">Beauty &amp; Wellness</span>
-                <span class="work-pan-hint">Scroll Preview</span>
+                <span class="work-badge">Hospitality · Live</span>
+                <span class="work-pan-hint">Hovering Scroll Preview</span>
                 <span class="work-arrow" aria-hidden="true">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                     <path d="M7 17L17 7M17 7H8M17 7v9" />
@@ -536,18 +531,155 @@
               </div>
               <div class="work-meta">
                 <div class="work-meta-top">
-                  <span>Case Study 07</span>
-                  <span>Live Website</span>
+                  <span>Case Study 04</span>
+                  <span>Arumbakkam, Chennai</span>
                 </div>
-                <h3>Glow Spa &amp; Beauty Studio</h3>
+                <h3>Vigrama Restaurant</h3>
                 <p>
-                  Soft, rejuvenating beauty salon website presenting curated rituals, specialist
-                  profiles, visual galleries, and direct appointment triggers.
+                  Heritage South Indian restaurant site with bilingual Tamil-English branding,
+                  searchable digital menu with Veg/Non-Veg filters, interactive order list builder,
+                  and a 200-guest banquet hall showcase.
+                </p>
+                <div class="chip-row">
+                  <span class="chip">Digital Menu</span>
+                  <span class="chip">Order List UI</span>
+                  <span class="chip">Bilingual Brand</span>
+                </div>
+                <div class="featured-actions">
+                  <a
+                    href="https://vigrama.netlify.app"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-cobalt btn-sm"
+                    data-stop-modal
+                  >
+                    <span>Visit Live Site</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <path d="M7 17L17 7M17 7H8M17 7v9" />
+                    </svg>
+                  </a>
+                  <button type="button" class="btn btn-outline-dark btn-sm" data-open-project="9">
+                    <span>Case Breakdown</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 10: Aleyamma's Kitchen (Half-width with Full-Page Hover Scroller) -->
+            <article
+              class="work-card"
+              data-category="hospitality"
+              data-open-project="10"
+              data-cursor="View"
+              data-reveal="scale"
+            >
+              <div class="work-media has-pan">
+                <img
+                  class="pan-img"
+                  src="assets/images/projects/aleyamma-full.jpg"
+                  alt="Aleyamma's Kitchen Kerala cloud kitchen full-page website preview"
+                  loading="lazy"
+                />
+                <span class="work-badge">Cloud Kitchen · Live</span>
+                <span class="work-pan-hint">Hovering Scroll Preview</span>
+                <span class="work-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M7 17L17 7M17 7H8M17 7v9" />
+                  </svg>
+                </span>
+              </div>
+              <div class="work-meta">
+                <div class="work-meta-top">
+                  <span>Case Study 05</span>
+                  <span>Choolaimedu, Chennai</span>
+                </div>
+                <h3>Aleyamma's Kitchen</h3>
+                <p>
+                  Authentic Kerala home-cooked cloud kitchen showcase featuring banana-leaf
+                  editorial photography, interactive WhatsApp order bag, searchable menu filters,
+                  and Swiggy/Zomato ordering links.
+                </p>
+                <div class="chip-row">
+                  <span class="chip">WhatsApp Bag</span>
+                  <span class="chip">Kerala Cuisine</span>
+                  <span class="chip">Menu Filters</span>
+                </div>
+                <div class="featured-actions">
+                  <a
+                    href="https://aleyammas-kitchen.netlify.app/"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-cobalt btn-sm"
+                    data-stop-modal
+                  >
+                    <span>Visit Live Site</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <path d="M7 17L17 7M17 7H8M17 7v9" />
+                    </svg>
+                  </a>
+                  <button type="button" class="btn btn-outline-dark btn-sm" data-open-project="10">
+                    <span>Case Breakdown</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- 8: FlexFit Unisex Gym (Full-Page Hover Scroller) -->
+            <article
+              class="work-card"
+              data-category="fitness"
+              data-open-project="8"
+              data-cursor="View"
+              data-reveal
+            >
+              <div class="work-media has-pan">
+                <img
+                  class="pan-img"
+                  src="assets/images/projects/flexfit-full.jpg"
+                  alt="FlexFit Unisex Gym Choolaimedu full-page website preview"
+                  loading="lazy"
+                />
+                <span class="work-badge">Fitness &amp; Gym · Live</span>
+                <span class="work-pan-hint">Hovering Scroll Preview</span>
+                <span class="work-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <path d="M7 17L17 7M17 7H8M17 7v9" />
+                  </svg>
+                </span>
+              </div>
+              <div class="work-meta">
+                <div class="work-meta-top">
+                  <span>Case Study 06</span>
+                  <span>Choolaimedu, Chennai</span>
+                </div>
+                <h3>FlexFit Unisex Gym</h3>
+                <p>
+                  High-contrast dark-mode fitness website with electric volt accents, training
+                  programs, an interactive crowd-timing chart, facility gallery, member reviews,
+                  and WhatsApp free-trial bookings.
                 </p>
                 <div class="chip-row">
                   <span class="chip">HTML5 &amp; CSS3</span>
-                  <span class="chip">Treatment Menus</span>
-                  <span class="chip">JavaScript</span>
+                  <span class="chip">Crowd Chart UI</span>
+                  <span class="chip">WhatsApp Leads</span>
+                  <span class="chip">Local SEO</span>
+                </div>
+                <div class="featured-actions">
+                  <a
+                    href="https://flextfit-unisex-gym.netlify.app"
+                    target="_blank"
+                    rel="noopener"
+                    class="btn btn-cobalt btn-sm"
+                    data-stop-modal
+                  >
+                    <span>Visit Live Site</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                      <path d="M7 17L17 7M17 7H8M17 7v9" />
+                    </svg>
+                  </a>
+                  <button type="button" class="btn btn-outline-dark btn-sm" data-open-project="8">
+                    <span>Case Breakdown</span>
+                  </button>
                 </div>
               </div>
             </article>
